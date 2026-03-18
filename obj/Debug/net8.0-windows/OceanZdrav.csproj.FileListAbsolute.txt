@@ -1,0 +1,82 @@
+C:\Users\zaich\OneDrive\Рабочий стол\OceanZdrav\bin\Debug\net8.0-windows\Resources\icon.ico
+C:\Users\zaich\OneDrive\Рабочий стол\OceanZdrav\bin\Debug\net8.0-windows\Resources\logo.png
+C:\Users\zaich\OneDrive\Рабочий стол\OceanZdrav\bin\Debug\net8.0-windows\Resources\MedicationImages\Dilimonam.jpg
+C:\Users\zaich\OneDrive\Рабочий стол\OceanZdrav\bin\Debug\net8.0-windows\Resources\MedicationImages\Dilipredipidem.jpg
+C:\Users\zaich\OneDrive\Рабочий стол\OceanZdrav\bin\Debug\net8.0-windows\Resources\MedicationImages\Estretinikasan.jpg
+C:\Users\zaich\OneDrive\Рабочий стол\OceanZdrav\bin\Debug\net8.0-windows\Resources\MedicationImages\Gadocrine.jpg
+C:\Users\zaich\OneDrive\Рабочий стол\OceanZdrav\bin\Debug\net8.0-windows\Resources\MedicationImages\Guanazepam.jpg
+C:\Users\zaich\OneDrive\Рабочий стол\OceanZdrav\bin\Debug\net8.0-windows\Resources\MedicationImages\Nabaaldolamezin.jpg
+C:\Users\zaich\OneDrive\Рабочий стол\OceanZdrav\bin\Debug\net8.0-windows\Resources\MedicationImages\Predistatin.jpg
+C:\Users\zaich\OneDrive\Рабочий стол\OceanZdrav\bin\Debug\net8.0-windows\Resources\picture.png
+C:\Users\zaich\OneDrive\Рабочий стол\OceanZdrav\bin\Debug\net8.0-windows\OceanZdrav.exe
+C:\Users\zaich\OneDrive\Рабочий стол\OceanZdrav\bin\Debug\net8.0-windows\OceanZdrav.deps.json
+C:\Users\zaich\OneDrive\Рабочий стол\OceanZdrav\bin\Debug\net8.0-windows\OceanZdrav.runtimeconfig.json
+C:\Users\zaich\OneDrive\Рабочий стол\OceanZdrav\bin\Debug\net8.0-windows\OceanZdrav.dll
+C:\Users\zaich\OneDrive\Рабочий стол\OceanZdrav\bin\Debug\net8.0-windows\OceanZdrav.pdb
+C:\Users\zaich\OneDrive\Рабочий стол\OceanZdrav\bin\Debug\net8.0-windows\Microsoft.EntityFrameworkCore.dll
+C:\Users\zaich\OneDrive\Рабочий стол\OceanZdrav\bin\Debug\net8.0-windows\Microsoft.EntityFrameworkCore.Abstractions.dll
+C:\Users\zaich\OneDrive\Рабочий стол\OceanZdrav\bin\Debug\net8.0-windows\Microsoft.EntityFrameworkCore.Relational.dll
+C:\Users\zaich\OneDrive\Рабочий стол\OceanZdrav\bin\Debug\net8.0-windows\Microsoft.Extensions.Caching.Abstractions.dll
+C:\Users\zaich\OneDrive\Рабочий стол\OceanZdrav\bin\Debug\net8.0-windows\Microsoft.Extensions.Caching.Memory.dll
+C:\Users\zaich\OneDrive\Рабочий стол\OceanZdrav\bin\Debug\net8.0-windows\Microsoft.Extensions.Configuration.Abstractions.dll
+C:\Users\zaich\OneDrive\Рабочий стол\OceanZdrav\bin\Debug\net8.0-windows\Microsoft.Extensions.DependencyInjection.dll
+C:\Users\zaich\OneDrive\Рабочий стол\OceanZdrav\bin\Debug\net8.0-windows\Microsoft.Extensions.DependencyInjection.Abstractions.dll
+C:\Users\zaich\OneDrive\Рабочий стол\OceanZdrav\bin\Debug\net8.0-windows\Microsoft.Extensions.Logging.dll
+C:\Users\zaich\OneDrive\Рабочий стол\OceanZdrav\bin\Debug\net8.0-windows\Microsoft.Extensions.Logging.Abstractions.dll
+C:\Users\zaich\OneDrive\Рабочий стол\OceanZdrav\bin\Debug\net8.0-windows\Microsoft.Extensions.Options.dll
+C:\Users\zaich\OneDrive\Рабочий стол\OceanZdrav\bin\Debug\net8.0-windows\Microsoft.Extensions.Primitives.dll
+C:\Users\zaich\OneDrive\Рабочий стол\OceanZdrav\bin\Debug\net8.0-windows\MySqlConnector.dll
+C:\Users\zaich\OneDrive\Рабочий стол\OceanZdrav\bin\Debug\net8.0-windows\Pomelo.EntityFrameworkCore.MySql.dll
+C:\Users\zaich\OneDrive\Рабочий стол\OceanZdrav\bin\Debug\net8.0-windows\System.Diagnostics.DiagnosticSource.dll
+C:\Users\zaich\OneDrive\Рабочий стол\OceanZdrav\obj\Debug\net8.0-windows\OceanZdrav.csproj.AssemblyReference.cache
+C:\Users\zaich\OneDrive\Рабочий стол\OceanZdrav\obj\Debug\net8.0-windows\OceanZdrav.GeneratedMSBuildEditorConfig.editorconfig
+C:\Users\zaich\OneDrive\Рабочий стол\OceanZdrav\obj\Debug\net8.0-windows\OceanZdrav.AssemblyInfoInputs.cache
+C:\Users\zaich\OneDrive\Рабочий стол\OceanZdrav\obj\Debug\net8.0-windows\OceanZdrav.AssemblyInfo.cs
+C:\Users\zaich\OneDrive\Рабочий стол\OceanZdrav\obj\Debug\net8.0-windows\OceanZdrav.csproj.CoreCompileInputs.cache
+C:\Users\zaich\OneDrive\Рабочий стол\OceanZdrav\obj\Debug\net8.0-windows\OceanZdrav.csproj.Up2Date
+C:\Users\zaich\OneDrive\Рабочий стол\OceanZdrav\obj\Debug\net8.0-windows\OceanZdrav.dll
+C:\Users\zaich\OneDrive\Рабочий стол\OceanZdrav\obj\Debug\net8.0-windows\refint\OceanZdrav.dll
+C:\Users\zaich\OneDrive\Рабочий стол\OceanZdrav\obj\Debug\net8.0-windows\OceanZdrav.pdb
+C:\Users\zaich\OneDrive\Рабочий стол\OceanZdrav\obj\Debug\net8.0-windows\OceanZdrav.genruntimeconfig.cache
+C:\Users\zaich\OneDrive\Рабочий стол\OceanZdrav\obj\Debug\net8.0-windows\ref\OceanZdrav.dll
+C:\Users\Student\Desktop\OceanZdrav\bin\Debug\net8.0-windows\Resources\icon.ico
+C:\Users\Student\Desktop\OceanZdrav\bin\Debug\net8.0-windows\Resources\logo.png
+C:\Users\Student\Desktop\OceanZdrav\bin\Debug\net8.0-windows\Resources\MedicationImages\Dilimonam.jpg
+C:\Users\Student\Desktop\OceanZdrav\bin\Debug\net8.0-windows\Resources\MedicationImages\Dilipredipidem.jpg
+C:\Users\Student\Desktop\OceanZdrav\bin\Debug\net8.0-windows\Resources\MedicationImages\Estretinikasan.jpg
+C:\Users\Student\Desktop\OceanZdrav\bin\Debug\net8.0-windows\Resources\MedicationImages\Gadocrine.jpg
+C:\Users\Student\Desktop\OceanZdrav\bin\Debug\net8.0-windows\Resources\MedicationImages\Guanazepam.jpg
+C:\Users\Student\Desktop\OceanZdrav\bin\Debug\net8.0-windows\Resources\MedicationImages\Nabaaldolamezin.jpg
+C:\Users\Student\Desktop\OceanZdrav\bin\Debug\net8.0-windows\Resources\MedicationImages\Predistatin.jpg
+C:\Users\Student\Desktop\OceanZdrav\bin\Debug\net8.0-windows\Resources\picture.png
+C:\Users\Student\Desktop\OceanZdrav\bin\Debug\net8.0-windows\OceanZdrav.exe
+C:\Users\Student\Desktop\OceanZdrav\bin\Debug\net8.0-windows\OceanZdrav.deps.json
+C:\Users\Student\Desktop\OceanZdrav\bin\Debug\net8.0-windows\OceanZdrav.runtimeconfig.json
+C:\Users\Student\Desktop\OceanZdrav\bin\Debug\net8.0-windows\OceanZdrav.dll
+C:\Users\Student\Desktop\OceanZdrav\bin\Debug\net8.0-windows\OceanZdrav.pdb
+C:\Users\Student\Desktop\OceanZdrav\bin\Debug\net8.0-windows\Microsoft.EntityFrameworkCore.dll
+C:\Users\Student\Desktop\OceanZdrav\bin\Debug\net8.0-windows\Microsoft.EntityFrameworkCore.Abstractions.dll
+C:\Users\Student\Desktop\OceanZdrav\bin\Debug\net8.0-windows\Microsoft.EntityFrameworkCore.Relational.dll
+C:\Users\Student\Desktop\OceanZdrav\bin\Debug\net8.0-windows\Microsoft.Extensions.Caching.Abstractions.dll
+C:\Users\Student\Desktop\OceanZdrav\bin\Debug\net8.0-windows\Microsoft.Extensions.Caching.Memory.dll
+C:\Users\Student\Desktop\OceanZdrav\bin\Debug\net8.0-windows\Microsoft.Extensions.Configuration.Abstractions.dll
+C:\Users\Student\Desktop\OceanZdrav\bin\Debug\net8.0-windows\Microsoft.Extensions.DependencyInjection.dll
+C:\Users\Student\Desktop\OceanZdrav\bin\Debug\net8.0-windows\Microsoft.Extensions.DependencyInjection.Abstractions.dll
+C:\Users\Student\Desktop\OceanZdrav\bin\Debug\net8.0-windows\Microsoft.Extensions.Logging.dll
+C:\Users\Student\Desktop\OceanZdrav\bin\Debug\net8.0-windows\Microsoft.Extensions.Logging.Abstractions.dll
+C:\Users\Student\Desktop\OceanZdrav\bin\Debug\net8.0-windows\Microsoft.Extensions.Options.dll
+C:\Users\Student\Desktop\OceanZdrav\bin\Debug\net8.0-windows\Microsoft.Extensions.Primitives.dll
+C:\Users\Student\Desktop\OceanZdrav\bin\Debug\net8.0-windows\MySqlConnector.dll
+C:\Users\Student\Desktop\OceanZdrav\bin\Debug\net8.0-windows\Pomelo.EntityFrameworkCore.MySql.dll
+C:\Users\Student\Desktop\OceanZdrav\bin\Debug\net8.0-windows\System.Diagnostics.DiagnosticSource.dll
+C:\Users\Student\Desktop\OceanZdrav\obj\Debug\net8.0-windows\OceanZdrav.csproj.AssemblyReference.cache
+C:\Users\Student\Desktop\OceanZdrav\obj\Debug\net8.0-windows\OceanZdrav.GeneratedMSBuildEditorConfig.editorconfig
+C:\Users\Student\Desktop\OceanZdrav\obj\Debug\net8.0-windows\OceanZdrav.AssemblyInfoInputs.cache
+C:\Users\Student\Desktop\OceanZdrav\obj\Debug\net8.0-windows\OceanZdrav.AssemblyInfo.cs
+C:\Users\Student\Desktop\OceanZdrav\obj\Debug\net8.0-windows\OceanZdrav.csproj.CoreCompileInputs.cache
+C:\Users\Student\Desktop\OceanZdrav\obj\Debug\net8.0-windows\OceanZdrav.csproj.CopyComplete
+C:\Users\Student\Desktop\OceanZdrav\obj\Debug\net8.0-windows\OceanZdrav.dll
+C:\Users\Student\Desktop\OceanZdrav\obj\Debug\net8.0-windows\refint\OceanZdrav.dll
+C:\Users\Student\Desktop\OceanZdrav\obj\Debug\net8.0-windows\OceanZdrav.pdb
+C:\Users\Student\Desktop\OceanZdrav\obj\Debug\net8.0-windows\OceanZdrav.genruntimeconfig.cache
+C:\Users\Student\Desktop\OceanZdrav\obj\Debug\net8.0-windows\ref\OceanZdrav.dll
